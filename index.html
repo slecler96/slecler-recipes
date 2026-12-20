@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes recettes</title>
+<meta name="claude:search" content="Carnet de recettes de cuisine personnel : liste des recettes, quantités recalculées selon le nombre de personnes, étapes et lecture vocale de la recette. Une page liste de courses regroupe les ingrédients de plusieurs recettes par rayon. Couleurs chaudes orange et safran, gros boutons pour la cuisine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#recettes">Mes recettes</a>
+    <nav>
+      <a href="#recettes" id="nav-recettes">Recettes</a>
+      <a href="#courses" id="nav-courses"><span class="long">Liste de courses</span><span class="court">Courses</span> <span id="nb-sel" class="pill" hidden></span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="recettes.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
