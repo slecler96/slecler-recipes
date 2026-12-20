@@ -280,5 +280,50 @@ const RECETTES = [
       "Sans air fryer : four à 210 °C pendant 25 à 30 min sur plaque recouverte de papier cuisson, avec un filet d’huile, en retournant à mi-cuisson.",
       "La recette d’origine ne donne pas la température du air fryer : 180 à 190 °C est la valeur habituelle pour ce type de panure."
     ]
+  },
+  {
+    id: "risotto-poire-gorgonzola",
+    titre: "Risotto poire gorgonzola",
+    sousTitre: "poires rôties au balsamique et noix",
+    source: "d’après Galbani",
+    couleur: "#6f7d1c",
+    base: 4,
+    prep: "15 min",
+    cuisson: "30 min",
+    groupes: [
+      {
+        titre: "",
+        ingredients: [
+          { q: 300, u: "g", n: "riz à risotto", d: "(arborio)", rayon: "Épicerie" },
+          { q: 1, n: "oignon jaune", p: "oignons jaunes", rayon: "Fruits et légumes" },
+          { q: 100, u: "g", n: "beurre", rayon: "Crèmerie" },
+          { q: 150, u: "ml", n: "vin blanc sec", d: "(1 verre)", rayon: "Épicerie" },
+          { q: 800, u: "ml", n: "bouillon de légumes", d: "chaud", rayon: "Épicerie" },
+          { q: 2, n: "poire", rayon: "Fruits et légumes" },
+          { q: 2, u: "cas", n: "vinaigre balsamique", rayon: "Épices et condiments" },
+          { q: 200, u: "g", n: "gorgonzola", d: "(crémeux, type Gorgonzola Cremoso)", rayon: "Crèmerie" },
+          { q: 50, u: "g", n: "parmesan râpé", rayon: "Crèmerie" },
+          { txt: "Quelques cerneaux de noix", n: "cerneaux de noix", rayon: "Épicerie" },
+          { txt: "Sel, poivre", n: "sel, poivre", placard: true }
+        ]
+      }
+    ],
+    etapes: [
+      "Faire chauffer le bouillon dans une casserole et le maintenir frémissant pendant toute la cuisson.",
+      "Éplucher et émincer finement l’oignon. Éplucher les poires, retirer le cœur et les couper en petits dés.",
+      "Faire fondre la moitié du beurre dans une sauteuse et y faire revenir l’oignon quelques minutes, sans coloration.",
+      "Ajouter le riz et remuer jusqu’à ce que les grains soient bien enrobés de beurre et deviennent translucides (nacrés).",
+      "Verser le vin blanc et remuer jusqu’à ce qu’il soit évaporé.",
+      "Ajouter une louche de bouillon chaud sans cesser de remuer, puis une autre dès que le riz a tout absorbé. Continuer ainsi jusqu’à épuisement du bouillon, environ 20 min à feu doux, jusqu’à ce que le riz soit tendre et crémeux.",
+      "Pendant ce temps, faire fondre le reste du beurre dans une poêle, ajouter la moitié des dés de poire et le vinaigre balsamique, et laisser dorer quelques minutes. Réserver.",
+      "Hors du feu, incorporer au risotto le reste des dés de poire, le gorgonzola et le parmesan. Rectifier en sel et en poivre et bien mélanger.",
+      "Servir bien chaud, garni des poires rôties au balsamique et des noix concassées."
+    ],
+    conseils: [
+      "La recette d’origine ne donne ni temps de préparation ni temps de cuisson : 15 min et 30 min sont des estimations.",
+      "« 1 verre de vin blanc » a été converti en {{150|ml}}.",
+      "La source parle à la fois de 80 cl de bouillon et de « faire bouillir le bouillon dans 1 litre d’eau » (sans doute un cube de bouillon) : prévoir un peu d’eau chaude en plus si le riz n’est pas cuit une fois le bouillon épuisé.",
+      "Goûter avant de saler : le gorgonzola et le parmesan sont déjà salés."
+    ]
   }
 ];
