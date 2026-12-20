@@ -325,5 +325,50 @@ const RECETTES = [
       "La source parle à la fois de 80 cl de bouillon et de « faire bouillir le bouillon dans 1 litre d’eau » (sans doute un cube de bouillon) : prévoir un peu d’eau chaude en plus si le riz n’est pas cuit une fois le bouillon épuisé.",
       "Goûter avant de saler : le gorgonzola et le parmesan sont déjà salés."
     ]
+  },
+  {
+    id: "dahl-lentilles-corail-cookeo",
+    titre: "Dahl de lentilles corail",
+    sousTitre: "au Cookeo, lait de coco et tomate",
+    source: "d’après Bérengère sur 750g",
+    couleur: "#9c4a1a",
+    base: 4,
+    prep: "15 min",
+    cuisson: "28 min",
+    groupes: [
+      {
+        titre: "",
+        ingredients: [
+          { q: 300, u: "g", n: "lentilles corail", rayon: "Épicerie" },
+          { q: 1, n: "oignon jaune", p: "oignons jaunes", rayon: "Fruits et légumes" },
+          { q: 2, u: "gousse", n: "ail", rayon: "Fruits et légumes" },
+          { q: 15, u: "g", n: "gingembre frais", d: "(un morceau d’environ 3 cm)", rayon: "Fruits et légumes" },
+          { q: 1, u: "cas", n: "curcuma", rayon: "Épices et condiments" },
+          { q: 1, u: "cas", n: "garam masala", rayon: "Épices et condiments" },
+          { q: 250, u: "ml", n: "coulis de tomate", rayon: "Épicerie" },
+          { q: 250, u: "ml", n: "lait de coco", rayon: "Épicerie" },
+          { q: 600, u: "ml", n: "eau", achat: false },
+          { txt: "Un filet d’huile d’olive", n: "huile d’olive", placard: true },
+          { txt: "Sel, poivre", n: "sel, poivre", placard: true },
+          { txt: "Coriandre fraîche pour servir", n: "coriandre fraîche", rayon: "Fruits et légumes" }
+        ]
+      }
+    ],
+    etapes: [
+      "Éplucher et émincer finement l’oignon. Éplucher et hacher l’ail. Éplucher et râper le gingembre.",
+      "Mettre le Cookeo en mode « Dorer » et y faire revenir l’oignon quelques instants avec un filet d’huile d’olive.",
+      "Ajouter l’ail, le gingembre et le curcuma, mélanger et laisser dorer 4 min en remuant de temps en temps avec une cuillère en bois.",
+      "Ajouter les lentilles corail et mélanger. Verser l’eau, saler et poivrer.",
+      "Fermer le Cookeo et lancer le mode « Cuisson rapide » (ou « Cuisson sous pression ») pour 2 min. Ouvrir une fois la vapeur échappée.",
+      "Verser le lait de coco et le coulis de tomate, ajouter le garam masala et mélanger. Goûter et rectifier en sel et en poivre.",
+      "Passer en mode « Cuisson douce » (ou « Mijotage ») pour 20 min, jusqu’à obtenir un dahl épais et fondant.",
+      "Servir bien chaud, parsemé de coriandre fraîche."
+    ],
+    conseils: [
+      "« 3 cm de gingembre frais » a été converti en environ {{15|g}} pour la liste de courses.",
+      "Un avis sur 750g signale un Cookeo en erreur pendant la cuisson sous pression et des lentilles déjà en purée : bien décoller le fond après le mode « Dorer » (en grattant avec un peu d’eau) avant de fermer, car les lentilles corail attachent facilement.",
+      "Sans Cookeo : même recette dans une cocotte, en laissant cuire les lentilles dans l’eau 10 à 15 min à couvert avant d’ajouter lait de coco et coulis, puis 10 min de mijotage à feu doux (temps habituel, non donné par la source).",
+      "Se sert avec du riz basmati ou des naans. Se garde 3 jours au frais et épaissit en refroidissant : détendre avec un peu d’eau en réchauffant."
+    ]
   }
 ];
