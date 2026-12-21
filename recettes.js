@@ -370,5 +370,56 @@ const RECETTES = [
       "Sans Cookeo : même recette dans une cocotte, en laissant cuire les lentilles dans l’eau 10 à 15 min à couvert avant d’ajouter lait de coco et coulis, puis 10 min de mijotage à feu doux (temps habituel, non donné par la source).",
       "Se sert avec du riz basmati ou des naans. Se garde 3 jours au frais et épaissit en refroidissant : détendre avec un peu d’eau en réchauffant."
     ]
+  },
+  {
+    id: "gratin-bi-gout-legumineuses",
+    titre: "Gratin bi-goût",
+    sousTitre: "patate douce, chou-fleur et haricots blancs",
+    source: "d’après un réel Instagram",
+    couleur: "#b5462a",
+    base: 4,
+    prep: "20 min",
+    cuisson: "1 h 15 à 1 h 25",
+    groupes: [
+      {
+        titre: "Pour les légumes rôtis",
+        ingredients: [
+          { q: 2, n: "patate douce", p: "patates douces", d: "belles", rayon: "Fruits et légumes" },
+          { q: 1, n: "chou-fleur", p: "choux-fleurs", d: "petit", rayon: "Fruits et légumes" },
+          { q: 3, u: "cas", n: "huile d’olive", d: "plus un peu pour le plat", placard: true },
+          { txt: "Paprika", n: "paprika", rayon: "Épices et condiments" },
+          { txt: "Thym", n: "thym séché", rayon: "Épices et condiments" },
+          { txt: "Sel, poivre", n: "sel, poivre", placard: true }
+        ]
+      },
+      {
+        titre: "Pour l’appareil et le gratin",
+        ingredients: [
+          { q: 1, n: "boîte de haricots blancs", p: "boîtes de haricots blancs", d: "(environ {{400|g}}), rincés et égouttés", rayon: "Épicerie" },
+          { q: 2, n: "œuf", rayon: "Crèmerie" },
+          { q: 200, u: "ml", n: "lait", d: "végétal ou non", rayon: "Crèmerie" },
+          { q: 1, u: "cas", n: "levure nutritionnelle", d: "ou maltée (facultatif)", rayon: "Épicerie" },
+          { txt: "1 pincée de sel", n: "sel", placard: true },
+          { txt: "Une fine couche de chapelure", n: "chapelure", rayon: "Épicerie" },
+          { txt: "Parmesan ou comté râpé", n: "parmesan râpé", rayon: "Crèmerie" }
+        ]
+      }
+    ],
+    etapes: [
+      "Préchauffer le four à 180 °C.",
+      "Couper le chou-fleur en fleurettes et les patates douces en cubes. Les étaler sur une plaque de cuisson, arroser de {{3|cas}} d’huile d’olive, puis assaisonner de paprika, de thym, de sel et de poivre.",
+      "Enfourner pour environ 45 min : les patates douces doivent être bien cuites pour s’écraser facilement.",
+      "Pendant ce temps, mixer les œufs avec le lait, les haricots blancs rincés et égouttés, la levure nutritionnelle si vous en utilisez et une pincée de sel, jusqu’à obtenir un appareil lisse.",
+      "Huiler un plat à gratin et y déposer les cubes de patate douce. Saler, poivrer, ajouter un peu de thym, puis les écraser avec le fond d’un verre.",
+      "Saupoudrer d’une fine couche de chapelure, puis répartir le chou-fleur par-dessus. Verser l’appareil aux œufs et aux haricots blancs.",
+      "Parsemer de parmesan ou de comté râpé et donner un tour de moulin à poivre.",
+      "Enfourner pour 30 à 40 min à 180 °C, jusqu’à ce que le dessus soit doré et l’appareil pris.",
+      "Laisser tiédir quelques minutes avant de découper : c’est important pour que le gratin se tienne bien."
+    ],
+    conseils: [
+      "Délicieux avec une belle salade de mâche.",
+      "La recette d’origine ne précise ni le nombre de personnes ni le poids de la boîte de haricots : 4 personnes et une boîte standard de {{400|g}} (environ {{240|g}} égouttés) sont des estimations.",
+      "Pour une version sans lactose, prendre un lait végétal et remplacer le fromage par de la levure nutritionnelle."
+    ]
   }
 ];
